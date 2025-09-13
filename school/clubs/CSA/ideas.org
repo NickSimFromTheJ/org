@@ -1,0 +1,10 @@
+#+title: Ideas
+
+* Ideas
+
+*** Contest
++ [[https://rucp-contest.github.io/index.html]]
++ https://www.cs.cornell.edu/events/high-school-programming-workshop-and-contest
++ https://njtsa.tcnj.edu/2025-state-high-school-conference/
++ https://www.monmouth.edu/department-of-csse/department-of-computer-science-and-software-engineering-monmouth-university/mu-2023-high-school-programming-competition/?
+*** Hackathons

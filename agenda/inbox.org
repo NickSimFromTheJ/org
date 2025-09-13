@@ -1,0 +1,9 @@
+#+title: Inbox
+
+#+STARTUP: content showstars indent
+#+FILETAGS: inbox
+
+
+
+* Heading
+DEADLINE: <2025-08-28 Thu>

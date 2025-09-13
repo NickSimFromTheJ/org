@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<office:document-content xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0" xmlns:number="urn:oasis:names:tc:opendocument:xmlns:datastyle:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:chart="urn:oasis:names:tc:opendocument:xmlns:chart:1.0" xmlns:dr3d="urn:oasis:names:tc:opendocument:xmlns:dr3d:1.0" xmlns:math="http://www.w3.org/1998/Math/MathML" xmlns:form="urn:oasis:names:tc:opendocument:xmlns:form:1.0" xmlns:script="urn:oasis:names:tc:opendocument:xmlns:script:1.0" xmlns:ooo="http://openoffice.org/2004/office" xmlns:ooow="http://openoffice.org/2004/writer" xmlns:oooc="http://openoffice.org/2004/calc" xmlns:dom="http://www.w3.org/2001/xml-events" xmlns:xforms="http://www.w3.org/2002/xforms" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" office:version="1.3">
+  <office:font-face-decls>
+    <style:font-face style:name="Courier New" style:font-family-generic="modern" style:font-pitch="fixed" svg:font-family="'Courier New'" />
+  </office:font-face-decls>
+  <office:automatic-styles>
+    <text:list-style style:name="L1">
+      <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" style:num-format="1" text:start-value="1" style:num-suffix=".">
+        <style:list-level-properties text:list-level-position-and-space-mode="label-alignment" fo:text-align="right">
+          <style:list-level-label-alignment text:label-followed-by="listtab" text:list-tab-stop-position="0.5in" fo:text-indent="-0.25in" fo:margin-left="0.5in" />
+        </style:list-level-properties>
+      </text:list-level-style-number>
+    </text:list-style>
+    <text:list-style style:name="L2">
+      <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" style:num-format="1" text:start-value="1" style:num-suffix=".">
+        <style:list-level-properties text:list-level-position-and-space-mode="label-alignment" fo:text-align="right">
+          <style:list-level-label-alignment text:label-followed-by="listtab" text:list-tab-stop-position="0.5in" fo:text-indent="-0.25in" fo:margin-left="0.5in" />
+        </style:list-level-properties>
+      </text:list-level-style-number>
+    </text:list-style>
+    <text:list-style style:name="L3">
+      <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" style:num-format="1" text:start-value="1" style:num-suffix=".">
+        <style:list-level-properties text:list-level-position-and-space-mode="label-alignment" fo:text-align="right">
+          <style:list-level-label-alignment text:label-followed-by="listtab" text:list-tab-stop-position="0.5in" fo:text-indent="-0.25in" fo:margin-left="0.5in" />
+        </style:list-level-properties>
+      </text:list-level-style-number>
+      <text:list-level-style-number text:level="2" text:style-name="Numbering_20_Symbols" style:num-format="1" text:start-value="1" style:num-suffix=".">
+        <style:list-level-properties text:list-level-position-and-space-mode="label-alignment" fo:text-align="right">
+          <style:list-level-label-alignment text:label-followed-by="listtab" text:list-tab-stop-position="0.75in" fo:text-indent="-0.25in" fo:margin-left="0.75in" />
+        </style:list-level-properties>
+      </text:list-level-style-number>
+    </text:list-style>
+    <text:list-style style:name="L4">
+      <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" style:num-format="1" text:start-value="1" style:num-suffix=".">
+        <style:list-level-properties text:list-level-position-and-space-mode="label-alignment" fo:text-align="right">
+          <style:list-level-label-alignment text:label-followed-by="listtab" text:list-tab-stop-position="0.5in" fo:text-indent="-0.25in" fo:margin-left="0.5in" />
+        </style:list-level-properties>
+      </text:list-level-style-number>
+    </text:list-style>
+    <text:list-style style:name="L5">
+      <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" style:num-format="1" text:start-value="1" style:num-suffix=".">
+        <style:list-level-properties text:list-level-position-and-space-mode="label-alignment" fo:text-align="right">
+          <style:list-level-label-alignment text:label-followed-by="listtab" text:list-tab-stop-position="0.5in" fo:text-indent="-0.25in" fo:margin-left="0.5in" />
+        </style:list-level-properties>
+      </text:list-level-style-number>
+    </text:list-style>
+    <text:list-style style:name="L6">
+      <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" style:num-format="1" text:start-value="1" style:num-suffix=".">
+        <style:list-level-properties text:list-level-position-and-space-mode="label-alignment" fo:text-align="right">
+          <style:list-level-label-alignment text:label-followed-by="listtab" text:list-tab-stop-position="0.5in" fo:text-indent="-0.25in" fo:margin-left="0.5in" />
+        </style:list-level-properties>
+      </text:list-level-style-number>
+    </text:list-style>
+    <text:list-style style:name="L7">
+      <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" style:num-format="1" text:start-value="1" style:num-suffix=".">
+        <style:list-level-properties text:list-level-position-and-space-mode="label-alignment" fo:text-align="right">
+          <style:list-level-label-alignment text:label-followed-by="listtab" text:list-tab-stop-position="0.5in" fo:text-indent="-0.25in" fo:margin-left="0.5in" />
+        </style:list-level-properties>
+      </text:list-level-style-number>
+    </text:list-style>
+    <text:list-style style:name="L8">
+      <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" style:num-format="1" text:start-value="1" style:num-suffix=".">
+        <style:list-level-properties text:list-level-position-and-space-mode="label-alignment" fo:text-align="right">
+          <style:list-level-label-alignment text:label-followed-by="listtab" text:list-tab-stop-position="0.5in" fo:text-indent="-0.25in" fo:margin-left="0.5in" />
+        </style:list-level-properties>
+      </text:list-level-style-number>
+    </text:list-style>
+    <text:list-style style:name="L9">
+      <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" style:num-format="1" text:start-value="1" style:num-suffix=".">
+        <style:list-level-properties text:list-level-position-and-space-mode="label-alignment" fo:text-align="right">
+          <style:list-level-label-alignment text:label-followed-by="listtab" text:list-tab-stop-position="0.5in" fo:text-indent="-0.25in" fo:margin-left="0.5in" />
+        </style:list-level-properties>
+      </text:list-level-style-number>
+    </text:list-style>
+    <text:list-style style:name="L10">
+      <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" style:num-format="1" text:start-value="1" style:num-suffix=".">
+        <style:list-level-properties text:list-level-position-and-space-mode="label-alignment" fo:text-align="right">
+          <style:list-level-label-alignment text:label-followed-by="listtab" text:list-tab-stop-position="0.5in" fo:text-indent="-0.25in" fo:margin-left="0.5in" />
+        </style:list-level-properties>
+      </text:list-level-style-number>
+    </text:list-style>
+    <style:style style:name="T1" style:family="text"><style:text-properties fo:font-weight="bold" style:font-weight-asian="bold" style:font-weight-complex="bold" /></style:style>
+    <style:style style:name="fr2" style:family="graphic" style:parent-style-name="Formula"><style:graphic-properties style:vertical-pos="middle" style:vertical-rel="text" style:horizontal-pos="center" style:horizontal-rel="paragraph-content" style:wrap="none" /></style:style>
+    <style:style style:name="fr1" style:family="graphic" style:parent-style-name="Formula"><style:graphic-properties style:vertical-pos="middle" style:vertical-rel="text" /></style:style>
+    <style:style style:name="P1" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+    </style:style>
+    <style:style style:name="P2" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L2">
+    </style:style>
+    <style:style style:name="P3" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L3">
+    </style:style>
+    <style:style style:name="P4" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L4">
+    </style:style>
+    <style:style style:name="P5" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L5">
+    </style:style>
+    <style:style style:name="P6" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L6">
+    </style:style>
+    <style:style style:name="P7" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L7">
+    </style:style>
+    <style:style style:name="P8" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L8">
+    </style:style>
+    <style:style style:name="P9" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L9">
+    </style:style>
+    <style:style style:name="P10" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L10">
+    </style:style>
+  </office:automatic-styles>
+<office:body>
+<office:text>
+<text:p text:style-name="Title">Chapter 1</text:p>
+<text:p text:style-name="Author">Reyioa</text:p>
+<text:p text:style-name="Text_20_body">Ended On Page 19</text:p>
+<text:h text:style-name="Heading_20_1" text:outline-level="1"><text:bookmark-start text:name="political" />Political<text:bookmark-end text:name="political" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="in-euro-eurasian-history-nomadic-herders-were-attracted-to-the-wealth-of-farming-neighbors-and-because-of-this-conflict-happened-between-them" />In
+Euro Eurasian history, nomadic herders were attracted to the wealth of
+farming neighbors and because of this conflict happened between
+them<text:bookmark-end text:name="in-euro-eurasian-history-nomadic-herders-were-attracted-to-the-wealth-of-farming-neighbors-and-because-of-this-conflict-happened-between-them" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="peaceful-exchange-of-technologies-ideas-products-and-people-improved-both-sides" />Peaceful
+exchange of technologies, ideas, products, and people improved both
+sides<text:bookmark-end text:name="peaceful-exchange-of-technologies-ideas-products-and-people-improved-both-sides" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="perminatly-settled-farming-villages-had-gender-equality-from-hunting-and-gathering-times" />Perminatly
+settled farming villages had gender equality from hunting and gathering
+times<text:bookmark-end text:name="perminatly-settled-farming-villages-had-gender-equality-from-hunting-and-gathering-times" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="lived-without-kinds-chiefs-bureaucrats-aristocracies" />Lived
+without kinds, chiefs, bureaucrats,
+aristocracies<text:bookmark-end text:name="lived-without-kinds-chiefs-bureaucrats-aristocracies" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="flourished-in-africa-eurasia-americas" />Flourished
+in Africa, Eurasia,
+Americas<text:bookmark-end text:name="flourished-in-africa-eurasia-americas" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="pioneered-human-settlement" />Pioneered
+Human
+Settlement<text:bookmark-end text:name="pioneered-human-settlement" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="in-some-areas-there-was-more-inequality-where-chiefs-would-force-obedience-on-subjects" />In
+some areas, there was more inequality where chiefs would force obedience
+on
+subjects<text:bookmark-end text:name="in-some-areas-there-was-more-inequality-where-chiefs-would-force-obedience-on-subjects" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="gift-giving" />Gift
+Giving<text:bookmark-end text:name="gift-giving" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="religion" />Religion<text:bookmark-end text:name="religion" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="charisma" />Charisma<text:bookmark-end text:name="charisma" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="etc." />ETC.<text:bookmark-end text:name="etc." /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="chiefs-were-derived-by-senoir-lineage-tracing-down-to-the-first-son" />Chiefs
+were derived by senoir lineage tracing down to the first
+son<text:bookmark-end text:name="chiefs-were-derived-by-senoir-lineage-tracing-down-to-the-first-son" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="collected-tribute-food-materials" />Collected
+Tribute, Food,
+Materials<text:bookmark-end text:name="collected-tribute-food-materials" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="items-collected-were-redistributed-to-warriors-craftsmen-religious-specialist" />Items
+Collected were redistributed to warriors, craftsmen, religious
+specialist<text:bookmark-end text:name="items-collected-were-redistributed-to-warriors-craftsmen-religious-specialist" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="china-invented-beauracracy" />China
+invented
+beauracracy<text:bookmark-end text:name="china-invented-beauracracy" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="china-gave-the-highest-class-to-government-officals-able-to-move-up" />China
+gave the highest class to government officals able to move
+up<text:bookmark-end text:name="china-gave-the-highest-class-to-government-officals-able-to-move-up" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="india-birth-determined-class-and-little-social-mobility" />India
+birth determined class and little social
+mobility<text:bookmark-end text:name="india-birth-determined-class-and-little-social-mobility" /></text:h>
+<text:list text:style-name="L1">
+  <text:list-item>
+    <text:p text:style-name="P1">Caste System divided india into classes
+    b/c of ritual purity</text:p>
+  </text:list-item>
+</text:list>
+<text:h text:style-name="Heading_20_1" text:outline-level="1"><text:bookmark-start text:name="innovation" />Innovation<text:bookmark-end text:name="innovation" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="created-technological-innovations.-such-as-bone-needles-sickles-baskets-nets-pottery" />Created
+technological innovations. Such as bone needles, sickles, baskets, nets,
+pottery<text:bookmark-end text:name="created-technological-innovations.-such-as-bone-needles-sickles-baskets-nets-pottery" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="between-10000-and-2000-b.c-the-creation-of-agriculture-spread-across-asia-africa-and-americas" />Between
+10,000 and 2000 B.C, The creation of agriculture spread across Asia,
+Africa and
+Americas<text:bookmark-end text:name="between-10000-and-2000-b.c-the-creation-of-agriculture-spread-across-asia-africa-and-americas" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="deliberate-taming-and-breeding-of-animals" />Deliberate
+taming and breeding of
+animals<text:bookmark-end text:name="deliberate-taming-and-breeding-of-animals" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="cultivation-of-certain-types-of-plants" />Cultivation
+of certain types of
+plants<text:bookmark-end text:name="cultivation-of-certain-types-of-plants" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="transition-took-place-over-several-millennia" />Transition
+Took place over several
+millennia<text:bookmark-end text:name="transition-took-place-over-several-millennia" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="known-as-the-agricultural-revolution" />Known
+as the <text:span text:style-name="T1">Agricultural
+Revolution</text:span><text:bookmark-end text:name="known-as-the-agricultural-revolution" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="agricultural-revolution-created-cities-states-empires-civilization-writing-literature" />Agricultural
+Revolution created cities, states, empires, civilization, writing,
+literature<text:bookmark-end text:name="agricultural-revolution-created-cities-states-empires-civilization-writing-literature" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="chinese-civilization-created-silk-production-papermaking-printing-gunpowder" />Chinese
+Civilization created silk production, papermaking, printing,
+gunpowder<text:bookmark-end text:name="chinese-civilization-created-silk-production-papermaking-printing-gunpowder" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="islamic-civilization-advanced-in-math-medicine-astronomy-mettallurgy-water-management-etc." />Islamic
+Civilization advanced in math, medicine, astronomy, mettallurgy, water
+management,
+etc.<text:bookmark-end text:name="islamic-civilization-advanced-in-math-medicine-astronomy-mettallurgy-water-management-etc." /></text:h>
+<text:h text:style-name="Heading_20_1" text:outline-level="1"><text:bookmark-start text:name="economy" />Economy<text:bookmark-end text:name="economy" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="some-farming-villages-were-linked-by-trading-and-culture" />Some
+farming villages were linked by trading and
+culture<text:bookmark-end text:name="some-farming-villages-were-linked-by-trading-and-culture" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="civilization-was-the-outcome-of-a-productive-agricultural-economy" />Civilization
+was the outcome of a productive agricultural
+economy<text:bookmark-end text:name="civilization-was-the-outcome-of-a-productive-agricultural-economy" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="new-degree-of-occupation-of-an-agricultural-economy" />New
+degree of occupation of an agricultural
+economy<text:bookmark-end text:name="new-degree-of-occupation-of-an-agricultural-economy" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="merchants-scholars-priest-officials-scribes-soldiers-servants-entertainers-artisans" />Merchants,
+Scholars, Priest, Officials, Scribes, Soldiers, Servants, Entertainers,
+Artisans<text:bookmark-end text:name="merchants-scholars-priest-officials-scribes-soldiers-servants-entertainers-artisans" /></text:h>
+<text:h text:style-name="Heading_20_1" text:outline-level="1"><text:bookmark-start text:name="cultural" />Cultural<text:bookmark-end text:name="cultural" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="paleolithic-constructed-large-scale-monuments-and-had-cultural-creativity" />Paleolithic
+constructed large scale monuments and had cultural
+creativity<text:bookmark-end text:name="paleolithic-constructed-large-scale-monuments-and-had-cultural-creativity" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="australian-aboriginals-created-cave-paintings-and-sculptures" />Australian
+Aboriginals created cave paintings and
+sculptures<text:bookmark-end text:name="australian-aboriginals-created-cave-paintings-and-sculptures" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="created-advancements-in-art-and-architecture-during-the-time" />Created
+advancements in art and architecture during the
+time<text:bookmark-end text:name="created-advancements-in-art-and-architecture-during-the-time" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="traditions-provided-common-identity-for-millions-of-individuals" />Traditions
+provided common identity for millions of
+individuals<text:bookmark-end text:name="traditions-provided-common-identity-for-millions-of-individuals" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="created-inequalities" />Created
+Inequalities<text:bookmark-end text:name="created-inequalities" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="religon-stimulated-movements-that-challenged-for-power-along-with-allowing-ordinary-people-to-endure-suffering" />Religon
+Stimulated movements that challenged for power along with allowing
+ordinary people to endure
+suffering<text:bookmark-end text:name="religon-stimulated-movements-that-challenged-for-power-along-with-allowing-ordinary-people-to-endure-suffering" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="served-as-a-moral-guidance" />Served
+as a moral
+guidance<text:bookmark-end text:name="served-as-a-moral-guidance" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="hinduism-buddism-confucianism-daoism-judaism-christainty-islam-took-shape-from-600-700-bc" />Hinduism,
+Buddism, Confucianism, Daoism, Judaism, Christainty, Islam took shape
+from 600-700
+BC<text:bookmark-end text:name="hinduism-buddism-confucianism-daoism-judaism-christainty-islam-took-shape-from-600-700-bc" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="hinduism-is-the-oldest-largest-and-most-promient-religon-in-india" />Hinduism
+is the oldest largest and most promient religon in
+India<text:bookmark-end text:name="hinduism-is-the-oldest-largest-and-most-promient-religon-in-india" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="had-no-history-founder" />Had
+No History
+Founder<text:bookmark-end text:name="had-no-history-founder" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="focued-on-a-particualer-group-of-people" />Focued
+on a particualer group of
+people<text:bookmark-end text:name="focued-on-a-particualer-group-of-people" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="never-a-single-tradition" />Never
+a single
+tradition<text:bookmark-end text:name="never-a-single-tradition" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="polythestice-with-gods-and-goddesses" />Polythestice
+with gods and
+goddesses<text:bookmark-end text:name="polythestice-with-gods-and-goddesses" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="philosiphers-views-were-created-on-upanshads---indias-sacred-text" />Philosiphers
+views were created on
+<text:span text:style-name="T1">Upanshads</text:span> - Indias sacred
+text<text:bookmark-end text:name="philosiphers-views-were-created-on-upanshads---indias-sacred-text" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="buddism" />Buddism<text:bookmark-end text:name="buddism" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="spred-from-trade-routes-in-central-asia-china-japan-and-southeastr-asia" />Spred
+from trade routes in central asia, china, japan, and southeastr
+asia<text:bookmark-end text:name="spred-from-trade-routes-in-central-asia-china-japan-and-southeastr-asia" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="thervada-buddism-protrayed-buddha-as-a-wise-teacher" />Thervada
+Buddism protrayed buddha as a wise
+teacher<text:bookmark-end text:name="thervada-buddism-protrayed-buddha-as-a-wise-teacher" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="gained-a-following-of-monks-and-nuns" />Gained
+a following of monks and
+nuns<text:bookmark-end text:name="gained-a-following-of-monks-and-nuns" /></text:h>
+<text:list text:style-name="L2">
+  <text:list-item>
+    <text:p text:style-name="P2">Withdrawn from normal life</text:p>
+  </text:list-item>
+</text:list>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="mahayana-buddism-which-was-developed-in-the-common-area-allowed-for-a-greater-gain-of-people" />Mahayana
+Buddism which was developed in the Common area allowed for a greater
+gain of
+people<text:bookmark-end text:name="mahayana-buddism-which-was-developed-in-the-common-area-allowed-for-a-greater-gain-of-people" /></text:h>
+<text:list text:style-name="L3">
+  <text:list-item>
+    <text:p text:style-name="P3">Focused on enlightenment which was
+    available to everyone</text:p>
+  </text:list-item>
+  <text:list-item>
+    <text:p text:style-name="P3">Mayahana emphized faith through faith
+    and compassion</text:p>
+  </text:list-item>
+  <text:list-item>
+    <text:p text:style-name="P3">Wanted people to go to
+    Buddhahood</text:p>
+  </text:list-item>
+  <text:list-item>
+    <text:p text:style-name="P3">Artistic Representations of
+    supernatrual beings along with heaven and hell</text:p>
+  </text:list-item>
+  <text:list-item>
+    <text:p text:style-name="P3">Took roots in central assia, china,
+    japan, korea, southeast asia and more</text:p>
+  </text:list-item>
+  <text:list-item>
+    <text:p text:style-name="P3">Tibetian Buddism gave more power to
+    teachers</text:p>
+  </text:list-item>
+  <text:list-item>
+    <text:p text:style-name="P3">By 1200 Buddism has disappeared from
+    India</text:p>
+    <text:list>
+      <text:list-item>
+        <text:p text:style-name="P3">Knowed as the Bhakti
+        movement</text:p>
+      </text:list-item>
+    </text:list>
+  </text:list-item>
+</text:list>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="confuiusism" />Confuiusism<text:bookmark-end text:name="confuiusism" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="emerged-in-chinasa-warring-states-with-disorder-and-turmoil" />Emerged
+in Chinasa warring states with disorder and
+turmoil<text:bookmark-end text:name="emerged-in-chinasa-warring-states-with-disorder-and-turmoil" /></text:h>
+<text:list text:style-name="L4">
+  <text:list-item>
+    <text:p text:style-name="P4">Chinese thinkgs though of how order
+    could be restored</text:p>
+  </text:list-item>
+</text:list>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="path-to-socail-and-political-harmony" />Path
+to socail and political
+harmony<text:bookmark-end text:name="path-to-socail-and-political-harmony" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="confucius-attracted-a-group-of-followers-and-built-wrtitings-in-the-analects" />Confucius
+Attracted a group of followers and built wrtitings in The
+Analects<text:bookmark-end text:name="confucius-attracted-a-group-of-followers-and-built-wrtitings-in-the-analects" /></text:h>
+<text:list text:style-name="L5">
+  <text:list-item>
+    <text:p text:style-name="P5">Book was body of confuicism</text:p>
+  </text:list-item>
+</text:list>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="chinas-disorders-was-caused-by-moral-behavoir" />China's
+disorders was caused by moral
+behavoir<text:bookmark-end text:name="chinas-disorders-was-caused-by-moral-behavoir" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="focused-on-unequal-relationships" />Focused
+on unequal
+relationships<text:bookmark-end text:name="focused-on-unequal-relationships" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="if-the-superior-behaved-with-concern-then-the-inferior-would-be-motivated-with-deference" />If
+the superior behaved with concern then the inferior would be motivated
+with
+deference<text:bookmark-end text:name="if-the-superior-behaved-with-concern-then-the-inferior-would-be-motivated-with-deference" /></text:h>
+<text:list text:style-name="L6">
+  <text:list-item>
+    <text:p text:style-name="P6">Harmony would Prevail with this
+    method</text:p>
+  </text:list-item>
+</text:list>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="nurtured-moral-qualities" />Nurtured
+Moral
+Qualities<text:bookmark-end text:name="nurtured-moral-qualities" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="layed-framework-for-society-in-the-future" />Layed
+framework for society in the
+future<text:bookmark-end text:name="layed-framework-for-society-in-the-future" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="daoism" />Daoism<text:bookmark-end text:name="daoism" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="associated-with-laozi" />Associated
+with
+laozi<text:bookmark-end text:name="associated-with-laozi" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="thought-countered-confucism" />Thought
+countered
+Confucism<text:bookmark-end text:name="thought-countered-confucism" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="daoist-withrawl-to-natural-and-encourged-spontanoius-behavoir" />Daoist
+withrawl to natural and encourged spontanoius
+behavoir<text:bookmark-end text:name="daoist-withrawl-to-natural-and-encourged-spontanoius-behavoir" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="thought-confisism-destroyed-society" />Thought
+confisism destroyed
+society<text:bookmark-end text:name="thought-confisism-destroyed-society" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="wanted-people-to-withdraw-from-politics-and-socail-activism" />Wanted
+people to withdraw from politics and socail
+activism<text:bookmark-end text:name="wanted-people-to-withdraw-from-politics-and-socail-activism" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="simplicity-in-living-limited-government-and-abandonment-of-education" />Simplicity
+in living, limited government and abandonment of
+education<text:bookmark-end text:name="simplicity-in-living-limited-government-and-abandonment-of-education" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="widely-regared-by-elite-chinese-as-complimenting-confuises-ideologies" />Widely
+regared by elite chinese as complimenting Confuises
+ideologies<text:bookmark-end text:name="widely-regared-by-elite-chinese-as-complimenting-confuises-ideologies" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="judiasm" />Judiasm<text:bookmark-end text:name="judiasm" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="hebrews-later-known-as-the-jews." />Hebrews
+later known as the
+jews.<text:bookmark-end text:name="hebrews-later-known-as-the-jews." /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="only-had-one-god-who-is-above-all-others" />Only
+had one god who is above all
+others<text:bookmark-end text:name="only-had-one-god-who-is-above-all-others" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="later-on-god-became-a-trancendent-diety-of-purity" />Later
+on God became a trancendent diety of
+purity<text:bookmark-end text:name="later-on-god-became-a-trancendent-diety-of-purity" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="treated-god-as-a-divine-persion" />Treated
+god as a divine
+persion<text:bookmark-end text:name="treated-god-as-a-divine-persion" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="transformed-to-a-god-of-war-to-a-god-of-socail-justice-and-compassion" />transformed
+to a god of war to a god of socail justice and
+compassion<text:bookmark-end text:name="transformed-to-a-god-of-war-to-a-god-of-socail-justice-and-compassion" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="christianity" />Christianity<text:bookmark-end text:name="christianity" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="began-from-the-jewish-cultural-setting" />began
+from the Jewish cultural
+setting<text:bookmark-end text:name="began-from-the-jewish-cultural-setting" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="jeses-of-nazereth-became-a-teacher-and-then-was-later-executed" />Jeses
+of Nazereth became a teacher and then was later
+executed<text:bookmark-end text:name="jeses-of-nazereth-became-a-teacher-and-then-was-later-executed" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="jeses-was-a-wisdom-teacher" />Jeses
+was a wisdom
+teacher<text:bookmark-end text:name="jeses-was-a-wisdom-teacher" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="spoke-on-behalf-of-the-poor" />Spoke
+on behalf of the
+Poor<text:bookmark-end text:name="spoke-on-behalf-of-the-poor" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="focused-on-revitalizing-the-jewish-traidiition" />Focused
+on revitalizing the Jewish
+traidiition<text:bookmark-end text:name="focused-on-revitalizing-the-jewish-traidiition" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="faith-was-spread-through-missionaries-saint-paul" />Faith
+was spread through Missionaries <text:span text:style-name="T1">Saint
+Paul</text:span><text:bookmark-end text:name="faith-was-spread-through-missionaries-saint-paul" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="was-rejected-by-rome-because-of-monotheism" />Was
+rejected by rome because of
+monotheism<text:bookmark-end text:name="was-rejected-by-rome-because-of-monotheism" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="develoiped-into-hierarchical-organization-in-rome-replcaing-house-churchease" />Develoiped
+into hierarchical organization in rome replcaing house
+churchease<text:bookmark-end text:name="develoiped-into-hierarchical-organization-in-rome-replcaing-house-churchease" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="islam" />Islam<text:bookmark-end text:name="islam" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="muhammad-ibn-abdullah-a-trader-from-mecca-meditated-in-the-mountains" /><text:span text:style-name="T1">Muhammad
+Ibn Abdullah</text:span> a trader from Mecca meditated in the
+mountains<text:bookmark-end text:name="muhammad-ibn-abdullah-a-trader-from-mecca-meditated-in-the-mountains" /></text:h>
+<text:list text:style-name="L7">
+  <text:list-item>
+    <text:p text:style-name="P7">Had a religoius expersence</text:p>
+  </text:list-item>
+  <text:list-item>
+    <text:p text:style-name="P7">Was Allah messenger to the
+    Arabs</text:p>
+  </text:list-item>
+</text:list>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="muhammid-revalations-were-put-in-the-quaran-as-the-very-words-of-god" />Muhammid
+revalations were put in the Quaran as the very words of
+god<text:bookmark-end text:name="muhammid-revalations-were-put-in-the-quaran-as-the-very-words-of-god" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="muhammad-was-threatening-to-authorities-in-mecca-and-forced-to-leave" />Muhammad
+was threatening to authorities in Mecca and forced to
+leave<text:bookmark-end text:name="muhammad-was-threatening-to-authorities-in-mecca-and-forced-to-leave" /></text:h>
+<text:list text:style-name="L8">
+  <text:list-item>
+    <text:p text:style-name="P8">Resisted and gathered an army and began
+    itself as a new state</text:p>
+  </text:list-item>
+  <text:list-item>
+    <text:p text:style-name="P8">Arabs soon took the offensive after
+    muhammads death</text:p>
+  </text:list-item>
+  <text:list-item>
+    <text:p text:style-name="P8">80% of mecca became muslim</text:p>
+  </text:list-item>
+</text:list>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="islam-brought-transatlantic-trade" />Islam
+brought transatlantic
+trade<text:bookmark-end text:name="islam-brought-transatlantic-trade" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="ulama-were-learened-scholars-who-served-as-judges" />Ulama
+were learened scholars who served as
+judges<text:bookmark-end text:name="ulama-were-learened-scholars-who-served-as-judges" /></text:h>
+<text:list text:style-name="L9">
+  <text:list-item>
+    <text:p text:style-name="P9">Transmission of ideas happened during
+    this time</text:p>
+  </text:list-item>
+</text:list>
+<text:h text:style-name="Heading_20_1" text:outline-level="1"><text:bookmark-start text:name="environment" />Environment<text:bookmark-end text:name="environment" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="paleolithic-humans-managed-themselves-by-hunting-and-gathering-around-there-surroundings" />Paleolithic
+Humans managed themselves by hunting and gathering around there
+surroundings<text:bookmark-end text:name="paleolithic-humans-managed-themselves-by-hunting-and-gathering-around-there-surroundings" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="in-areas-where-farming-was-difficult-such-as-the-arctic-grassland-and-desert-many-more-focused-on-domestic-animals" />In
+Areas where farming was difficult, such as the arctic, grassland, and
+desert many more focused on domestic
+animals<text:bookmark-end text:name="in-areas-where-farming-was-difficult-such-as-the-arctic-grassland-and-desert-many-more-focused-on-domestic-animals" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="animals-could-turn-grass-and-waste-into-meat-fiber-hide-and-milk" />Animals
+could turn grass and waste into meat, fiber, hide and
+milk<text:bookmark-end text:name="animals-could-turn-grass-and-waste-into-meat-fiber-hide-and-milk" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="used-for-transport-and-warfare" />Used
+for transport and
+warfare<text:bookmark-end text:name="used-for-transport-and-warfare" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="herders-emerged-in-central-asia-arabian-peninsula-sahara-desert" />Herders
+emerged in Central Asia, Arabian Peninsula, Sahara
+Desert<text:bookmark-end text:name="herders-emerged-in-central-asia-arabian-peninsula-sahara-desert" /></text:h>
+<text:list text:style-name="L10">
+  <text:list-item>
+    <text:p text:style-name="P10">Moved seasonally</text:p>
+  </text:list-item>
+</text:list>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="societies-didnt-exist-like-this-in-the-americas-due-to-animals-not-wanting-to-domesticate" />Societies
+didn't exist like this in the Americas due to animals not wanting to
+domesticate<text:bookmark-end text:name="societies-didnt-exist-like-this-in-the-americas-due-to-animals-not-wanting-to-domesticate" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="societies-are-shaped-by-their-environment." />Societies
+are shaped by their
+environment.<text:bookmark-end text:name="societies-are-shaped-by-their-environment." /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="mesopotamia-egypt-peru-india-china-grew-in-river-vallys-that-offered-agriculture" />Mesopotamia,
+Egypt, Peru, India, China grew in river vallys that offered
+agriculture<text:bookmark-end text:name="mesopotamia-egypt-peru-india-china-grew-in-river-vallys-that-offered-agriculture" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="mountain-regions-such-as-greece-supported-rive-cities-than-a-unified-empire" />Mountain
+regions such as Greece supported rive cities than a unified
+empire<text:bookmark-end text:name="mountain-regions-such-as-greece-supported-rive-cities-than-a-unified-empire" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="rainforest-prevented-contain-from-other-civilizations" />Rainforest
+prevented contain from other
+civilizations<text:bookmark-end text:name="rainforest-prevented-contain-from-other-civilizations" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="oceans-seperated-afro-eurasain-work-from-the-western-hemisphere" />Oceans
+seperated Afro-Eurasain work from the Western
+hemisphere<text:bookmark-end text:name="oceans-seperated-afro-eurasain-work-from-the-western-hemisphere" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="civilizations-had-an-impact-on-thier-enviroment" />Civilizations
+had an impact on thier
+enviroment<text:bookmark-end text:name="civilizations-had-an-impact-on-thier-enviroment" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="roman-civilization-domanated-mediterranean-basin-from-500-bc-to-500-ce" />Roman
+Civilization Domanated mediterranean basin from 500 BC to 500
+CE<text:bookmark-end text:name="roman-civilization-domanated-mediterranean-basin-from-500-bc-to-500-ce" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="islamic-civilization-was-the-most-expanive-and-influential-throughout-afro-eurasia" />Islamic
+Civilization was the most expanive and influential throughout
+afro-eurasia<text:bookmark-end text:name="islamic-civilization-was-the-most-expanive-and-influential-throughout-afro-eurasia" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="islam-spread-thorugh-spain-to-asia" />Islam
+spread thorugh spain to
+asia<text:bookmark-end text:name="islam-spread-thorugh-spain-to-asia" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="silk-road-was-operating-for-1500-years-and-connected-china-and-the-mediterrainian-world" />Silk
+road was operating for 1500 years and connected china and the
+mediterrainian
+world<text:bookmark-end text:name="silk-road-was-operating-for-1500-years-and-connected-china-and-the-mediterrainian-world" /></text:h>
+<text:h text:style-name="Heading_20_1" text:outline-level="1"><text:bookmark-start text:name="social" />Social<text:bookmark-end text:name="social" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="paleolithic-people-created-distinct-societies-with-history-culture-language-identity-stories." />Paleolithic
+People created distinct societies with history, culture, language,
+identity,
+stories.<text:bookmark-end text:name="paleolithic-people-created-distinct-societies-with-history-culture-language-identity-stories." /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="paleolithic-societies-traveled-in-bands-from-25-50-people-with-relationship-and-kinship" />Paleolithic
+societies traveled in bands from 25-50 people with relationship and
+kinship<text:bookmark-end text:name="paleolithic-societies-traveled-in-bands-from-25-50-people-with-relationship-and-kinship" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="others-lived-in-permanent-settlements" />Others
+lived in permanent
+settlements<text:bookmark-end text:name="others-lived-in-permanent-settlements" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="due-to-the-agricultural-revolution-many-settled-in-one-place" />Due
+to the Agricultural Revolution, Many settled in one
+place<text:bookmark-end text:name="due-to-the-agricultural-revolution-many-settled-in-one-place" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="many-different-societies-emerged-due-to-the-agricultural-revolution" />Many
+different societies emerged due to the agricultural
+revolution<text:bookmark-end text:name="many-different-societies-emerged-due-to-the-agricultural-revolution" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="the-bottom-of-socail-hierarchy-in-all-civilizations-were-owned-or-enslaved-people" />The
+bottom of socail hierarchy in all civilizations were owned or enslaved
+people<text:bookmark-end text:name="the-bottom-of-socail-hierarchy-in-all-civilizations-were-owned-or-enslaved-people" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="usually-debtors-or-prisoners-of-war-with-few-rights" />Usually
+Debtors or Prisoners of War with few
+rights<text:bookmark-end text:name="usually-debtors-or-prisoners-of-war-with-few-rights" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="most-civlizations-practiced-slavery" />Most
+civlizations practiced
+slavery<text:bookmark-end text:name="most-civlizations-practiced-slavery" /></text:h>
+<text:h text:style-name="Heading_20_2" text:outline-level="2"><text:bookmark-start text:name="patriarchy---male-dominance-was-common-to-socail-life-in-all-civilizations" /><text:span text:style-name="T1">Patriarchy</text:span>
+- Male Dominance was common to socail life in all
+civilizations<text:bookmark-end text:name="patriarchy---male-dominance-was-common-to-socail-life-in-all-civilizations" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="usally-less-restrictive-for-women-in-the-earlier-years" />Usally
+less restrictive for women in the earlier
+years<text:bookmark-end text:name="usally-less-restrictive-for-women-in-the-earlier-years" /></text:h>
+<text:h text:style-name="Heading_20_3" text:outline-level="3"><text:bookmark-start text:name="elite-women-enjoyed-priviliges" />Elite
+women enjoyed
+priviliges<text:bookmark-end text:name="elite-women-enjoyed-priviliges" /></text:h>
+</office:text>
+</office:body>
+</office:document-content>
